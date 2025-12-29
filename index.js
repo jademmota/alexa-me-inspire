@@ -20,7 +20,7 @@ const LaunchRequestHandler = {
 const InspiracaoIntentHandler = {
     canHandle(handlerInput) {
         return Alexa.getRequestType(handlerInput.requestEnvelope) === 'IntentRequest'
-            && (Alexa.getIntentName(handlerInput.requestEnvelope) === 'InspiracaoIntent'
+            && (Alexa.getIntentName(handlerInput.requestEnvelope) === 'InspiracaoIntent' // Aqui é alterado com o nome da intent
                 || Alexa.getIntentName(handlerInput.requestEnvelope) === 'AMAZON.YesIntent');
     },
     handle(handlerInput) {
